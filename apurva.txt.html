@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Happy Birthday Aaisha ❤️ Will You Be Mine?</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ff758c 0%, #ff7eb3 50%, #fad0c4 100%);
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            position: relative;
+            cursor: pointer;
+        }
+
+        /* Floating animated hearts & sparkles */
+        .floating-emoji {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1;
+            font-size: 1.8rem;
+            animation: floatUp 6s ease-in forwards;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(100vh) scale(0.3) rotate(0deg);
+                opacity: 0;
+            }
+            20% {
+                opacity: 1;
+            }
+            80% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-20vh) scale(1.2) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* main container */
+        .container {
+            position: relative;
+            z-index: 10;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Glassmorphism card with Aaisha's magical aura */
+        .proposal-card {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border-radius: 70px;
+            box-shadow: 0 40px 60px rgba(0, 0, 0, 0.3), 0 0 0 8px rgba(255, 200, 220, 0.7), inset 0 2px 10px rgba(255,255,200,0.8);
+            padding: 40px 35px;
+            max-width: 750px;
+            width: 100%;
+            text-align: center;
+            transition: transform 0.3s ease;
+            animation: cardPulse 2.5s infinite alternate;
+        }
+
+        @keyframes cardPulse {
+            0% {
+                box-shadow: 0 40px 60px rgba(0, 0, 0, 0.2), 0 0 0 8px rgba(255, 200, 220, 0.5);
+                transform: scale(1);
+            }
+            100% {
+                box-shadow: 0 50px 70px rgba(0, 0, 0, 0.35), 0 0 0 14px rgba(255, 120, 160, 0.7);
+                transform: scale(1.01);
+            }
+        }
+
+        /* Title with Aaisha's name - eye-catching */
+        .main-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5rem;
+            background: linear-gradient(135deg, #ff0844, #ffb199, #ff6a88, #ffd6e0);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradientShift 3s ease infinite, bounceText 1.2s ease;
+            margin-bottom: 10px;
+        }
+
+        .name-highlight {
+            display: inline-block;
+            background: linear-gradient(135deg, #ff4d6d, #ffb347);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: gradientShift 2s ease infinite;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes bounceText {
+            0% { transform: scale(0.8); opacity: 0; letter-spacing: -3px; }
+            60% { transform: scale(1.05); }
+            100% { transform: scale(1); opacity: 1; letter-spacing: normal; }
+        }
+
+        .subheading {
+            font-size: 1.2rem;
+            color: #ff2e63;
+            font-weight: 500;
+            background: rgba(255,240,245,0.7);
+            display: inline-block;
+            padding: 6px 22px;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(4px);
+        }
+
+        /* Eye-catching short wishes carousel with Aaisha's name integration */
+        .wishes-gallery {
+            background: linear-gradient(145deg, #fff5f8, #ffeef4);
+            border-radius: 60px;
+            padding: 20px 18px;
+            margin: 20px 0;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+        }
+
+        .wishes-header {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #c9184a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .animated-emoji-strip {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .animated-emoji-strip span {
+            font-size: 2rem;
+            display: inline-block;
+            animation: bounceEmoji 1.4s infinite ease;
+        }
+
+        @keyframes bounceEmoji {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-12px) rotate(8deg); }
+        }
+
+        .wish-card {
+            background: rgba(255,255,250,0.9);
+            border-radius: 45px;
+            padding: 20px;
+            min-height: 130px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            transition: all 0.4s;
+            box-shadow: inset 0 0 5px rgba(0,0,0,0.02), 0 8px 18px rgba(0,0,0,0.05);
+        }
+
+        .wish-text {
+            font-size: 1.35rem;
+            font-weight: 600;
+            color: #a82b4e;
+            line-height: 1.4;
+            font-family: 'Dancing Script', cursive;
+            animation: fadeWish 0.6s ease;
+        }
+
+        @keyframes fadeWish {
+            from { opacity: 0; transform: translateX(20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .wish-nav {
+            margin-top: 18px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .wish-btn {
+            background: #ffb7c5;
+            border: none;
+            border-radius: 40px;
+            padding: 8px 24px;
+            font-weight: bold;
+            color: #9e1e46;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 0.85rem;
+        }
+
+        .wish-btn:hover {
+            background: #ff4d6d;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Love Meter with floating hearts */
+        .love-section {
+            background: rgba(255, 235, 240, 0.8);
+            border-radius: 60px;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+
+        .love-bar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .love-label {
+            font-weight: 700;
+            color: #d90429;
+        }
+
+        .meter {
+            flex: 1;
+            height: 14px;
+            background: #ffccd5;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .meter-fill {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, #ff4d6d, #ff9eb5);
+            animation: fillMeter 2s ease-out;
+        }
+
+        @keyframes fillMeter {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        /* PROPOSAL BOX with her name */
+        .proposal-box {
+            background: linear-gradient(135deg, #fff0f5, #ffe0e9);
+            border-radius: 65px;
+            padding: 20px 15px;
+            margin: 18px 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .floating-rings {
+            font-size: 3.5rem;
+            animation: ringSpin 3s infinite, glowPulse 1s infinite alternate;
+            display: inline-block;
+            cursor: pointer;
+            filter: drop-shadow(0 0 6px gold);
+        }
+
+        @keyframes ringSpin {
+            0% { transform: rotate(0deg) scale(1);}
+            50% { transform: rotate(10deg) scale(1.08);}
+            100% { transform: rotate(0deg) scale(1);}
+        }
+
+        @keyframes glowPulse {
+            0% { text-shadow: 0 0 2px gold; }
+            100% { text-shadow: 0 0 20px #ffaa44, 0 0 5px white; }
+        }
+
+        .proposal-question {
+            font-size: 2rem;
+            font-weight: bold;
+            font-family: 'Dancing Script', cursive;
+            color: #a4133c;
+            margin: 15px 0 8px;
+        }
+
+        .proposal-request {
+            background: #ffffffdb;
+            display: inline-block;
+            padding: 12px 28px;
+            border-radius: 60px;
+            font-size: 1.7rem;
+            font-weight: bold;
+            color: #ed1c5f;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+            margin: 8px 0;
+        }
+
+        .proposal-request:hover {
+            background: #ff4d6d;
+            color: white;
+            transform: scale(1.04);
+        }
+
+        /* Buttons */
+        .action-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 20px 0;
+        }
+
+        .btn-yes, .btn-no {
+            padding: 12px 35px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.25s;
+            font-family: 'Poppins', sans-serif;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+        }
+
+        .btn-yes {
+            background: #ff4d6d;
+            color: white;
+        }
+
+        .btn-yes:hover {
+            background: #e63946;
+            transform: scale(1.08);
+        }
+
+        .btn-no {
+            background: #c9b6bd;
+            color: #4a2e38;
+        }
+
+        .response-area {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 250, 210, 0.9);
+            border-radius: 50px;
+            min-height: 85px;
+            backdrop-filter: blur(4px);
+        }
+
+        /* signature footer with full name and loving title */
+        .signature-footer {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #531c2e;
+            background: rgba(255,245,240,0.7);
+            padding: 10px 20px;
+            border-radius: 100px;
+            backdrop-filter: blur(4px);
+            width: 100%;
+            font-family: 'Dancing Script', cursive;
+            font-weight: bold;
+        }
+        .signature-footer span {
+            font-size: 1rem;
+            display: inline-block;
+            animation: gentlePulse 2s infinite;
+        }
+        @keyframes gentlePulse {
+            0% { opacity: 0.7; text-shadow: 0 0 0px pink; }
+            100% { opacity: 1; text-shadow: 0 0 5px #ff99aa; }
+        }
+
+        .countdown {
+            font-size: 0.8rem;
+            margin-top: 8px;
+        }
+        @media (max-width: 550px) {
+            .main-title { font-size: 2.4rem; }
+            .proposal-question { font-size: 1.5rem; }
+            .proposal-request { font-size: 1.2rem; padding: 8px 20px; }
+            .wish-text { font-size: 1rem; }
+        }
+
+        /* Special heart beat for her name */
+        @keyframes nameGlow {
+            0% { text-shadow: 0 0 0px #ff4d6d; }
+            100% { text-shadow: 0 0 12px #ff4d6d, 0 0 5px #ffb347; }
+        }
+        .her-name-special {
+            animation: nameGlow 1.2s infinite alternate;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+<div id="floatingContainer"></div>
+
+<div class="container">
+    <div class="proposal-card">
+        <!-- Main title with Aaisha's name sparkling -->
+        <div class="main-title">
+            🎂 Happy Birthday, <span class="her-name-special" style="background: linear-gradient(135deg, #ff0844, #ffb199); -webkit-background-clip: text; background-clip: text; color: transparent;">Aaisha Sen Thakuri</span> 🎂
+        </div>
+        <div class="subheading">✨ You make my world complete, my princess ✨</div>
+
+        <!-- Eye-catching short wishes with Aaisha's name integrated -->
+        <div class="wishes-gallery">
+            <div class="wishes-header">
+                <span>💖</span> For You, My Dearest Aaisha <span>💖</span>
+            </div>
+            <div class="animated-emoji-strip">
+                <span style="animation-delay:0s">🥰</span>
+                <span style="animation-delay:0.2s">😘</span>
+                <span style="animation-delay:0.4s">💕</span>
+                <span style="animation-delay:0.6s">💗</span>
+                <span style="animation-delay:0.8s">💖</span>
+                <span style="animation-delay:1s">💘</span>
+                <span style="animation-delay:1.2s">💝</span>
+            </div>
+            <div class="wish-card">
+                <div class="wish-text" id="dynamicWish">✨ Aaisha, every day with you feels like a celebration. You're my greatest gift! ✨</div>
+            </div>
+            <div class="wish-nav">
+                <button class="wish-btn" id="prevWishBtn">◀ Previous Wish</button>
+                <button class="wish-btn" id="nextWishBtn">Next Wish ▶</button>
+            </div>
+        </div>
+
+        <!-- Love meter with Aaisha's name -->
+        <div class="love-section">
+            <div class="love-bar">
+                <span class="love-label">❤️ Aaisha, my love for you ❤️</span>
+                <div class="meter"><div class="meter-fill"></div></div>
+                <span class="love-label">∞%</span>
+            </div>
+            <div style="font-size:0.8rem; margin-top:8px;">💌 My heart beats only for you, my beautiful Aaisha 💌</div>
+        </div>
+
+        <!-- PROPOSAL REQUEST with her name + animated love emojis -->
+        <div class="proposal-box">
+            <div class="floating-rings" id="ringTrigger">💍✨💎✨💍</div>
+            <div class="proposal-question">Aaisha Sen Thakuri, A Question From My Heart...</div>
+            <div class="proposal-request" id="proposalTextBtn">💖 Will you be my forever, Aaisha? 💖</div>
+            <div style="margin-top: 12px; font-size:0.9rem; color:#c44d6e;">
+                <span>💞</span> <span id="loveEmojiAnimate">💗</span> <span>💞</span> <span>For you, my love</span>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button class="btn-yes" id="yesButton">💕 YES! A Thousand Times Yes, Aaisha 💕</button>
+            <button class="btn-no" id="noButton">😉 You know I'm joking... click Yes, my love! 😉</button>
+        </div>
+
+        <div class="response-area" id="responseMessage">
+            💌 Tap the ring, the proposal, or click YES to make me the happiest man, Aaisha...
+        </div>
+        
+        <div class="countdown">
+            🎂 Birthday Magic Countdown for Aaisha 🎂 <span id="birthdayTimer">Loading...</span>
+        </div>
+
+        <!-- SIGNATURE FROM APURVA JUNG CHETTRI exactly as requested with all loving titles -->
+        <div class="signature-footer">
+            <span>❤️ From your loving, caring, respecting, valuable boy — <strong>Apurva Jung Chettri</strong> ❤️</span><br>
+            <span style="font-size:0.8rem;">✨ Aaisha, every heartbeat whispers your name, forever and always ✨</span>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ---------- EYE-CATCHING SHORT BIRTHDAY WISHES WITH Aaisha'S NAME ----------
+    const shortWishes = [
+        "🎈 Aaisha, Happy Birthday to the girl who stole my heart! You're my every dream come true. 🎈",
+        "💖 Another year of your magic, Aaisha! Stay as radiant as the stars. I love you endlessly. 💖",
+        "✨ On your birthday, Aaisha, I just want to say: You are my sunshine, my moon, and all my stars. ✨",
+        "🥳 Happy Birthday, my love Aaisha! Every moment with you is a gift. Let's make forever start today! 🥳",
+        "💍 Aaisha Sen Thakuri, you are the most beautiful chapter of my life. Happy Birthday to my future! 💍",
+        "💕 Wishing you a day as special as your smile, Aaisha. You make my world brighter. I adore you! 💕",
+        "🌹 Roses are red, violets are blue, my whole world is brighter because of you, Aaisha. Happy Birthday, darling! 🌹",
+        "💗 Aaisha, you are the missing piece of my soul. Every birthday of yours is a new reason for me to love you more. 💗"
+    ];
+    let wishIndex = 0;
+    const wishElement = document.getElementById('dynamicWish');
+    const prevBtn = document.getElementById('prevWishBtn');
+    const nextBtn = document.getElementById('nextWishBtn');
+
+    function updateWish() {
+        wishElement.style.animation = 'none';
+        wishElement.offsetHeight;
+        wishElement.style.animation = 'fadeWish 0.5s ease';
+        wishElement.innerHTML = shortWishes[wishIndex];
+        createMiniSparkle();
+    }
+    function createMiniSparkle() {
+        for(let i=0;i<6;i++) {
+            let spark = document.createElement('div');
+            spark.innerText = ['✨','💖','🎈','💗','💕'][Math.floor(Math.random()*5)];
+            spark.style.position = 'fixed';
+            spark.style.left = (Math.random() * 80 + 10) + '%';
+            spark.style.top = '40%';
+            spark.style.fontSize = '1.3rem';
+            spark.style.pointerEvents = 'none';
+            spark.style.opacity = '0.7';
+            spark.style.zIndex = '999';
+            spark.style.animation = 'floatUp 1.2s ease-out forwards';
+            document.body.appendChild(spark);
+            setTimeout(()=>spark.remove(),1200);
+        }
+    }
+    prevBtn.addEventListener('click', () => {
+        wishIndex = (wishIndex - 1 + shortWishes.length) % shortWishes.length;
+        updateWish();
+    });
+    nextBtn.addEventListener('click', () => {
+        wishIndex = (wishIndex + 1) % shortWishes.length;
+        updateWish();
+    });
+    updateWish();
+
+    // ---------- FLOATING LOVE EMOJIS & HEARTS ----------
+    function startFloatingEmojis() {
+        setInterval(() => {
+            const emojis = ['❤️', '💖', '💗', '💓', '💘', '💝', '🥰', '😍', '💕', '💞', '✨', '🎂', '🌸'];
+            const emoji = document.createElement('div');
+            emoji.classList.add('floating-emoji');
+            emoji.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+            emoji.style.left = Math.random() * 100 + '%';
+            emoji.style.fontSize = Math.random() * 28 + 20 + 'px';
+            emoji.style.animationDuration = Math.random() * 4 + 5 + 's';
+            emoji.style.animationDelay = Math.random() * 2 + 's';
+            document.body.appendChild(emoji);
+            setTimeout(() => emoji.remove(), 8000);
+        }, 500);
+    }
+    startFloatingEmojis();
+
+    // Confetti & Fireworks effect
+    function launchHeavyConfetti() {
+        if(typeof confetti !== 'undefined') {
+            confetti({ particleCount: 250, spread: 120, origin: { y: 0.6 }, colors: ['#ff4d6d', '#ffb347', '#ff87a3', '#ffccdd', '#ff99cc'], startVelocity: 28 });
+            confetti({ particleCount: 100, angle: 60, spread: 60, origin: { x: 0, y: 0.6 } });
+            confetti({ particleCount: 100, angle: 120, spread: 60, origin: { x: 1, y: 0.6 } });
+        }
+        for (let i=0;i<15;i++) {
+            setTimeout(() => {
+                let fireDiv = document.createElement('div');
+                fireDiv.style.position = 'fixed';
+                fireDiv.style.width = '8px';
+                fireDiv.style.height = '8px';
+                fireDiv.style.borderRadius = '50%';
+                fireDiv.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 65%)`;
+                fireDiv.style.left = Math.random() * window.innerWidth + 'px';
+                fireDiv.style.top = Math.random() * window.innerHeight * 0.6 + 'px';
+                fireDiv.style.pointerEvents = 'none';
+                fireDiv.style.zIndex = '999';
+                fireDiv.style.animation = 'explodeFire 0.7s ease-out forwards';
+                document.body.appendChild(fireDiv);
+                setTimeout(() => fireDiv.remove(), 700);
+            }, i * 80);
+        }
+    }
+    const styleSheet = document.createElement("style");
+    styleSheet.textContent = `@keyframes explodeFire { 0% { transform: scale(0); opacity: 1; } 100% { transform: scale(6); opacity: 0; } }`;
+    document.head.appendChild(styleSheet);
+
+    // Proposal acceptance function with Aaisha's name
+    function acceptProposal() {
+        const responseDiv = document.getElementById('responseMessage');
+        responseDiv.innerHTML = "💍💖 YES! Aaisha, YOU SAID YES! 💖💍 <br> You just made me the happiest man alive! I promise to love, cherish, and respect you every single day. Happy Birthday, my beautiful fiancée Aaisha Sen Thakuri! 💕🎉";
+        responseDiv.style.background = "#ffe0e7";
+        responseDiv.style.fontSize = "1.3rem";
+        responseDiv.style.color = "#b91d47";
+        const noBtn = document.getElementById('noButton');
+        noBtn.style.opacity = "0.5";
+        noBtn.disabled = true;
+        noBtn.style.cursor = "default";
+        launchHeavyConfetti();
+        for(let i=0;i<70;i++) {
+            setTimeout(() => {
+                let loveHeart = document.createElement('div');
+                loveHeart.innerText = '💖';
+                loveHeart.style.position = 'fixed';
+                loveHeart.style.left = Math.random() * 100 + '%';
+                loveHeart.style.bottom = '0%';
+                loveHeart.style.fontSize = '2rem';
+                loveHeart.style.pointerEvents = 'none';
+                loveHeart.style.animation = 'floatUp 2s ease-out forwards';
+                loveHeart.style.zIndex = '1000';
+                document.body.appendChild(loveHeart);
+                setTimeout(()=>loveHeart.remove(),2000);
+            }, i*20);
+        }
+        document.getElementById('ringTrigger').style.animation = "ringSpin 0.6s infinite, glowPulse 0.3s infinite alternate";
+        document.getElementById('ringTrigger').innerHTML = "💍💕💎💕💍 Aaisha 💍💕💎💕💍";
+        let msgDiv = document.createElement('div');
+        msgDiv.innerText = "💗 I LOVE YOU, Aaisha Sen Thakuri! MY EVERYTHING! 💗";
+        msgDiv.style.position = 'fixed';
+        msgDiv.style.bottom = '20%';
+        msgDiv.style.left = '50%';
+        msgDiv.style.transform = 'translateX(-50%)';
+        msgDiv.style.background = 'gold';
+        msgDiv.style.color = '#a4133c';
+        msgDiv.style.padding = '12px 28px';
+        msgDiv.style.borderRadius = '50px';
+        msgDiv.style.fontSize = '1.5rem';
+        msgDiv.style.fontWeight = 'bold';
+        msgDiv.style.fontFamily = "'Dancing Script', cursive";
+        msgDiv.style.zIndex = '1001';
+        msgDiv.style.boxShadow = '0 0 20px rgba(255,200,0,0.8)';
+        msgDiv.style.animation = 'fadeWish 0.4s';
+        document.body.appendChild(msgDiv);
+        setTimeout(() => msgDiv.remove(), 4000);
+    }
+
+    // Event listeners
+    document.getElementById('yesButton').addEventListener('click', acceptProposal);
+    document.getElementById('ringTrigger').addEventListener('click', acceptProposal);
+    document.getElementById('proposalTextBtn').addEventListener('click', acceptProposal);
+    
+    // No button playful run
+    const noButton = document.getElementById('noButton');
+    noButton.addEventListener('mouseover', () => {
+        if(noButton.disabled) return;
+        const randomX = Math.random() * (window.innerWidth - 180);
+        const randomY = Math.random() * (window.innerHeight - 250);
+        if(window.innerWidth > 600) {
+            noButton.style.position = 'fixed';
+            noButton.style.left = `${randomX}px`;
+            noButton.style.top = `${randomY}px`;
+            noButton.style.transition = "0.08s linear";
+        } else {
+            noButton.style.transform = "translateX(25px)";
+            setTimeout(() => { if(!noButton.disabled) noButton.style.transform = "translateX(0px)"; }, 150);
+        }
+    });
+    noButton.addEventListener('click', (e) => {
+        e.preventDefault();
+        if(noButton.disabled) return;
+        document.getElementById('responseMessage').innerHTML = "😜 Haha Aaisha! You can't escape my love, beautiful! Click the big YES button and let's start forever! 💖";
+        launchHeavyConfetti();
+        setTimeout(() => {
+            if(!noButton.disabled) document.getElementById('responseMessage').innerHTML = "💌 My heart is waiting for your 'YES', my dear Aaisha. 💌";
+        }, 2000);
+    });
+    
+    // Countdown to birthday
+    function updateCountdown() {
+        const now = new Date();
+        const currentYear = now.getFullYear();
+        const birthdayThisYear = new Date(currentYear, now.getMonth(), now.getDate());
+        let target = birthdayThisYear;
+        if (now > target) {
+            target.setFullYear(currentYear + 1);
+        }
+        const diff = target - now;
+        if (diff <= 0 && Math.abs(diff) < 86400000) {
+            document.getElementById('birthdayTimer').innerHTML = "🎉 TODAY IS YOUR SPECIAL DAY, Aaisha! 🎉 You are the queen of my heart!";
+            return;
+        }
+        const days = Math.floor(diff / (1000*60*60*24));
+        const hours = Math.floor((diff % (86400000))/3600000);
+        const minutes = Math.floor((diff % 3600000)/60000);
+        const secs = Math.floor((diff % 60000)/1000);
+        document.getElementById('birthdayTimer').innerHTML = `${days}d ${hours}h ${minutes}m ${secs}s until Aaisha's birthday magic ✨`;
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    
+    // Animated love emoji changer
+    const loveEmojiSpan = document.getElementById('loveEmojiAnimate');
+    const loveEmojisList = ['💗', '💖', '💕', '💞', '💓', '💘', '❤️‍🔥'];
+    let emojiIdx = 0;
+    setInterval(() => {
+        emojiIdx = (emojiIdx+1) % loveEmojisList.length;
+        if(loveEmojiSpan) loveEmojiSpan.innerText = loveEmojisList[emojiIdx];
+    }, 600);
+    
+    // Load canvas-confetti
+    const scriptConf = document.createElement('script');
+    scriptConf.src = "https://cdn.jsdelivr.net/npm/canvas-confetti@1";
+    document.head.appendChild(scriptConf);
+    
+    setTimeout(() => {
+        if(typeof confetti !== 'undefined') confetti({ particleCount: 100, spread: 80, origin: { y: 0.7 }, colors: ['#ff99cc', '#ff4d6d'] });
+    }, 500);
+</script>
+</body>
+</html>
